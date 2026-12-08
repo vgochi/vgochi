@@ -1,7 +1,7 @@
 <h2 align="center">Bem-vindo ao meu perfil 👋</h2>
 
 <div align="center">
-  <img src="https://i.pinimg.com/originals/85/9e/ac/859eacc32ced400758d8b20b0ce19938.gif" />
+    <img src="https://streak-stats.demolab.com?user=vgochi&theme=tokyonight&hide_border=true" />
 </div>
 
 <br>
@@ -50,7 +50,7 @@
 
   <img width="12" />
 
-  <a href="mailto:seuemail@gmail.com">
+  <a href="mailto:valentina.gochi2@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" height="60" alt="gmail logo" />
   </a>
 </div>
