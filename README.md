@@ -31,7 +31,7 @@
 <td>
 
 <img
-  src="https://i.pinimg.com/originals/90/03/48/90034831c155c872a69c36f22ebfc182.gif"
+  src="https://i.pinimg.com/originals/85/9e/ac/859eacc32ced400758d8b20b0ce19938.gif"
   width="220"
 />
 
