@@ -1,7 +1,7 @@
 <h2 align="center">Bem-vindo ao meu perfil 👋</h2>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=vggochi&theme=tokyonight&hide_border=true" />
+  <img src="https://i.pinimg.com/originals/85/9e/ac/859eacc32ced400758d8b20b0ce19938.gif" />
 </div>
 
 <br>
